@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dyslexia Simulation</title>
+    <style>
+        body {
+            font-family: Garet;
+            background-color: #f4f4f4;
+            padding: 2em 5em;
+        }
+        .dyslexia {
+            font-size: 3em;
+            line-height: 1.6;
+        }
+        .swap { 
+            display: inline-block;
+            position: relative;
+        }
+        .swap::after {
+            content: attr(data-alt);
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: transparent;
+            text-shadow: 0px 0px 6px rgba(0, 0, 0, 0.5);
+        }
+        .blur {
+            filter: blur(2px);
+        }
+        .blend {
+            mix-blend-mode: difference;
+            color: #666;
+        }
+        .jumble {
+            display: inline-block;
+            transform: rotate(5deg);
+        }
+        .fade span {
+            opacity: 0.4;
+            font-weight: lighter;
+        }
+        .fade span:nth-child(odd) {
+            opacity: 1;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <p class="dyslexia">
+        <span class="swap" data-alt="Dyslexia">Dyselxia</span> is a <span class="swap" data-alt="common">cmomon</span> 
+        <span class="blend">learning</span> difference that <span class="blur">affects</span> how 
+        <span class="fade"><span>p</span><span>e</span><span>o</span><span>p</span><span>l</span><span>e</span></span> process 
+        <span class="blur">written</span> and spoken <span class="blend">language</span>. It is not related 
+        to <span class="fade"><span>i</span><span>n</span><span>t</span><span>e</span><span>l</span><span>l</span><span>i</span><span>g</span><span>e</span><span>n</span><span>c</span><span>e</span></span>, 
+        but rather to the way the brain <span class="blend">interprets</span> letters, 
+        <span class="jumble">words</span>, and <span class="fade"><span>s</span><span>o</span><span>u</span><span>n</span><span>d</span><span>s</span></span>.  
+        People with dyslexia may struggle with <span class="blur">reading</span>, 
+        <span class="swap" data-alt="writing">wirting</span>, and <span class="jumble">spelling</span>, even 
+        though they have <span class="fade"><span>n</span><span>o</span><span>r</span><span>m</span><span>a</span><span>l</span></span> 
+        vision and <span class="blend">intellectual</span> abilities.
+    </p>
+
+    <p class="dyslexia">
+        While <span class="swap" data-alt="dyslexia">dysleixa</span> presents challenges, it also 
+        comes with <span class="blend">unique</span> strengths, such as 
+        <span class="swap" data-alt="creative">ceraetive</span> thinking and 
+        <span class="swap" data-alt="problem-solving">prboelm-sloving</span> skills.  
+        With the <span class="blur">right</span> support, including 
+        <span class="fade"><span>s</span><span>p</span><span>e</span><span>c</span><span>i</span><span>a</span><span>l</span><span>i</span><span>z</span><span>e</span><span>d</span></span> 
+        teaching methods and <span class="blur">assistive</span> technology, 
+        <span class="jumble">individuals</span> with dyslexia can <span class="blend">learn</span> 
+        effectively and <span class="jumble">succeed</span> in various fields.
+    </p>
+
+</body>
+</html>
+

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dyslexia Simulation</title>
+    <style>
+        body {
+            font-family: Garet;
+            background-color: #f4f4f4;
+            padding: 2em 5em;
+        }
+        .dyslexia {
+            font-size: 3em;
+            line-height: 1.6;
+        }
+        .swap { 
+            display: inline-block;
+            position: relative;
+        }
+        .swap::after {
+            content: attr(data-alt);
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: transparent;
+            text-shadow: 0px 0px 6px rgba(0, 0, 0, 0.5);
+        }
+        .blur {
+            filter: blur(2px);
+        }
+        .blend {
+            mix-blend-mode: difference;
+            color: #666;
+        }
+        .jumble {
+            display: inline-block;
+            transform: rotate(5deg);
+        }
+        .fade span {
+            opacity: 0.4;
+            font-weight: lighter;
+        }
+        .fade span:nth-child(odd) {
+            opacity: 1;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <p class="dyslexia">Dyslexia is a common learning difference that affects how people process written and spoken language. It is not related to intelligence but rather to the way the brain interprets letters, words, and sounds. People with dyslexia may struggle with reading, writing, and spelling, even though they have normal vision and intellectual abilities.
+    </p>
+    <p class="dyslexia">
+    While dyslexia presents challenges, it also comes with unique strengths, such as creative thinking and problem-solving skills. With the right support, including specialized teaching methods and assistive technology, individuals with dyslexia can learn effectively and succeed in various fields.
+    </p>
+
+</body>
+</html>
+
